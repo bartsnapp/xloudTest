@@ -1,0 +1,10 @@
+{
+    "name": "Ximera build environment",
+    "image": "texlive/texlive:latest",
+
+    "features": {
+        "ghcr.io/devcontainers/features/node:1": {
+            "version": "22"
+        }
+    }
+}
